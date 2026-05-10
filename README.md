@@ -9,7 +9,7 @@
 
 ```
 ┌──────────────────────────────────────────────────────────┐
-│                    Lineage Framework                      │
+│                    Lineage Framework                     │
 │                                                          │
 │   DAG Registry  ──────────────────────────────────────   │
 │   (in-process,      dag_id → DAG                         │
