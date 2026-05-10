@@ -1,0 +1,4 @@
+flask>=3.0.0
+croniter>=2.0.0   # optional: for cron schedule strings
+pytest>=7.4.0
+pytest-cov>=4.1.0
